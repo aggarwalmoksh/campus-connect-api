@@ -7,7 +7,7 @@ permissions:
   contents: read
   packages: write
 env:
-  IMAGE: ghcr.io/$aggarwalmoksh/campus-connect-api   # api repo; use ml-service / campus-connect elsewhere
+  IMAGE: ghcr.io/aggarwalmoksh/campus-connect-api   # api repo; use ml-service / campus-connect elsewhere
 jobs:
   test:
     runs-on: ubuntu-latest
